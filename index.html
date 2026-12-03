@@ -58,7 +58,10 @@
 .day-night-home .contact-line-button{background:#08783e;color:#fff;text-align:center}
 .day-night-home .contact-line-button:hover{background:#066232}
 .day-night-home .class-offer{grid-template-columns:minmax(0,1fr) auto}
-.day-night-home #after-work-45{scroll-margin-top:100px}
+.day-night-home #after-work-45{scroll-margin-top:100px;grid-template-columns:minmax(0,1fr)}
+.after-work-details{display:flex;flex-wrap:wrap;gap:10px 24px;margin:0;padding:14px 18px;background:#f5eee6;color:#243242;border-radius:10px}
+.after-work-details dt{font-size:.8rem}
+.after-work-details dd{margin:2px 0 0;font-size:1.05rem;font-weight:800}
 @media(max-width:600px){
   .day-night-home .class-offer{grid-template-columns:1fr;gap:8px}
   .day-night-home .class-offer .price{text-align:left}
@@ -87,7 +90,7 @@
       <div class="section-heading reveal"><p class="eyebrow">ONE STUDIO, TWO MOODS</p><h2 id="day-night-title">昼も、夜も。<br>私らしく楽しむ時間。</h2><p>身体を動かす心地よさも、誰かに会う楽しみも。<br>同じ教室で、暮らしに合ったダンスの楽しみ方を。</p></div>
       <div class="mood-grid">
         <article class="mood-card mood-day reveal"><p class="mood-label">DAYTIME <span>昼の楽しみ方</span></p><h3>踊って、笑って、<br>日常に彩りを。</h3><p>明るいフロアで音楽に合わせて身体を動かす。ステップを覚える楽しさと、仲間との会話。自分のペースで続ける、大人の趣味を。</p><p class="mood-caption">社交ダンス・初めての方にも</p><a class="text-link" href="#classes">社交ダンスのご案内 <span>→</span></a></article>
-        <article class="mood-card mood-night reveal"><p class="mood-label">AFTER HOURS <span>夜の楽しみ方</span></p><h3>仕事帰りに<br>ちょっと寄り道。</h3><p>仕事帰りに、ラテンの音楽に合わせて踊りを楽しむひととき。</p><p class="mood-caption">女性向けクラス「アフターワーク45」</p><a class="text-link" href="#after-work-45">アフターワーク45のご案内 <span>→</span></a></article>
+        <article class="mood-card mood-night reveal"><p class="mood-label">AFTER HOURS <span>夜の楽しみ方</span></p><h3>仕事帰りに<br>ちょっと寄り道。</h3><p>仕事帰りに、ラテンの音楽に合わせて踊りを楽しむひととき。</p><p class="mood-caption">女性向けクラス「アフターワーク45」</p><a class="text-link" href="#after-work-45">アフターワーク45の日時・料金を見る <span>→</span></a></article>
       </div><p class="mood-note">ご参加いただける曜日・時間は、各クラスのご案内とレッスン予定をご確認ください。アフターワーク45の開催詳細はお問い合わせください。</p>
     </section>
     <section class="audience section-wrap" aria-labelledby="choice-title"><div class="section-heading reveal"><p class="eyebrow">FIND YOUR DANCE</p><h2 id="choice-title">好きな時間を、ここから。</h2><p>社交ダンスとアフターワーク45。暮らしに合った楽しみ方を見つけてください。</p></div><div class="audience-grid"><a class="audience-card social reveal" href="#classes"><span class="card-number">01</span><p>大人の趣味・交流に</p><h3>音楽と一緒に、<br>社交ダンス。</h3><span class="card-link">クラス・料金を見る →</span></a><a class="audience-card evening reveal" href="#after-work-45"><span class="card-number">02</span><p>女性のための、自分の時間</p><h3>仲間に会える、<br>アフターワーク45。</h3><span class="card-link">クラスのご案内へ →</span></a></div></section>
@@ -103,7 +106,11 @@
         </article>
         <article class="class-card class-offer" id="after-work-45">
           <div><h3>アフターワーク45</h3><p>ラテンの音楽に合わせて踊りを楽しむ、女性向けのクラスです。</p></div>
-          <p class="price">初回体験無料</p>
+          <dl class="after-work-details">
+            <div><dt>開催日時</dt><dd>毎週木曜 19:00〜19:45</dd></div>
+            <div><dt>通常料金</dt><dd>1回 1,200円</dd></div>
+            <div><dt>初回体験</dt><dd>無料</dd></div>
+          </dl>
           <video aria-label="アフターワーク45の紹介動画（15秒）" controls playsinline preload="none" poster="afterwork45-latin.jpg" width="540" height="960" style="display:block;grid-column:1 / -1;width:100%;max-width:280px;height:auto;aspect-ratio:9 / 16;background:#17131e;border-radius:12px">
             <source src="afterwork45-latin.mp4" type="video/mp4">
             <a href="afterwork45-latin.mp4">紹介動画（MP4）を開く</a>
