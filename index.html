@@ -235,6 +235,17 @@ footer a{color:#e8c987}
 .xmas-dates{flex:0 0 auto;background:rgba(255,255,255,.1);border:1px solid rgba(243,216,148,.55);border-radius:16px;padding:16px 20px;font-size:14.5px;line-height:1.9;backdrop-filter:blur(4px)}
 .xmas-dates strong{color:#f3d894}
 @media (prefers-reduced-motion: reduce){.bulb{animation:none}}
+
+/* blog entrance (2026-12-14) */
+.topbar nav a.nav-blog{background:rgba(255,255,255,.94);color:#1c1a17}
+.latest-blog{background:var(--paper2,#edf3ec);padding:18px 0}
+.latest-blog a{display:flex;align-items:center;gap:14px;background:var(--card,#fff);border:1px solid var(--line-c,#dde5da);border-radius:var(--radius,20px);padding:18px 20px;text-decoration:none;color:inherit;box-shadow:var(--shadow,0 10px 30px rgba(26,24,21,.06))}
+.latest-blog .lb-k{flex:none;background:var(--berry,#a61c2e);color:#fff;font-weight:800;font-size:12.5px;padding:5px 12px;border-radius:999px;letter-spacing:.04em}
+.latest-blog .lb-t{font-weight:800;font-size:16.5px;line-height:1.55}
+.latest-blog .lb-d{display:block;font-weight:500;font-size:13.5px;color:var(--ink2,#525a52);margin-top:2px}
+.latest-blog .lb-arrow{margin-left:auto;flex:none;font-weight:900;color:var(--gold2,#7d6230);font-size:20px}
+.blog-all{display:inline-flex;align-items:center;min-height:48px;margin-top:16px;padding:10px 24px;border-radius:999px;border:1.5px solid var(--gold2,#7d6230);color:var(--gold2,#7d6230);font-weight:800;text-decoration:none;background:#fff}
+@media(max-width:560px){.latest-blog a{padding:16px}.latest-blog .lb-t{font-size:15.5px}}
 </style>
 </head>
 <body>
@@ -251,6 +262,7 @@ footer a{color:#e8c987}
     <nav>
       <a href="#classes">クラス・料金</a>
       <a href="#access">アクセス</a>
+      <a class="nav-blog" href="blog/">ブログ</a>
       <a href="https://www.instagram.com/isod1133/" target="_blank" rel="noopener">Instagram</a>
     </nav>
   </div>
@@ -269,6 +281,18 @@ footer a{color:#e8c987}
     </div>
   </div>
 </header>
+
+<!-- ===== 最新ブログへの入口 ===== -->
+<section class="latest-blog" aria-label="最新のブログ記事">
+  <div class="wrap">
+    <a href="blog/posts/yagi-christmas-party-2026.html">
+      <span class="lb-k">ブログ最新記事</span>
+      <span class="lb-t">屋宜ダンススクール　クリスマスパーティーに参加させていただきました<span class="lb-d">12月13日のパーティーの様子を、写真とともにご紹介しています</span></span>
+      <span class="lb-arrow" aria-hidden="true">→</span>
+    </a>
+  </div>
+</section>
+
 
 <!-- ===== クリスマスのごあいさつ ===== -->
 <section class="xmas-band" aria-label="クリスマスのごあいさつと年末年始の営業">
@@ -438,10 +462,17 @@ footer a{color:#e8c987}
 </section>
 
 <!-- ===== ブログ ===== -->
-<section style="padding-top:0">
+<section id="blog" style="padding-top:0">
   <div class="wrap">
     <div class="sec-head"><p class="k">FROM THE BLOG</p><h2>石岡ダンス教室のブログ ― 石岡の社交ダンス初心者・子どものクラス向けの記事も</h2><p class="note" style="margin-top:10px">石岡でダンス教室を探している方へ。石岡で社交ダンスを始める初心者の方や、石岡で子どものダンス教室を探している方にも読んでほしい記事です。初めての方の不安が少しでも軽くなればうれしいです。</p></div>
     <div class="blog-grid">
+      <a class="blog-card" href="blog/posts/yagi-christmas-party-2026.html">
+        <span class="badge">ブログ ・ 最新記事</span>
+        <h3>屋宜ダンススクール　クリスマスパーティーに参加させていただきました</h3>
+        <p>12月13日、土浦で開かれた屋宜ダンススクールのクリスマスパーティーに参加させていただきました。会場の様子を写真とともにご紹介しています。</p>
+        <span class="go" style="font-weight:900;color:var(--gold2);font-size:14px">記事を読む →</span>
+      </a>
+
       <a class="blog-card" href="https://ishioka-dance-website.onrender.com/blog/posts/lesson-flow.html" target="_blank" rel="noopener">
         <span class="badge">ブログ ・ 初心者の方へ</span>
         <h3>初めてのレッスン、何をする？ ― 石岡の社交ダンス初心者の方へ</h3>
@@ -455,6 +486,7 @@ footer a{color:#e8c987}
         <span class="go" style="font-weight:900;color:var(--gold2);font-size:14px">記事を読む →</span>
       </a>
     </div>
+    <a class="blog-all" href="blog/">ブログ記事をすべて見る →</a>
     <p class="note" style="margin-top:12px">日々の出来事やお知らせは、<a href="https://www.instagram.com/isod1133/" target="_blank" rel="noopener" style="font-weight:700">Instagram（@isod1133）</a>でも発信しています。</p>
   </div>
 </section>
